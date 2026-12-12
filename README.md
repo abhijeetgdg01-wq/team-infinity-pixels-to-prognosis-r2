@@ -23,3 +23,7 @@ Repository for the **Pixels to Prognosis** Round 2 submission by **Team Infinity
 ## Related Resources
 - **Kaggle Dataset (Private):** `TEAM INFINITY Pixels to Prognosis R2` — `https://www.kaggle.com/datasets/abhijeetkumarpatra/team-infinity-pixels-to-prognosis-r2`
 - **Kaggle Notebook:** `team-infinity-p2p-r2-inference` — `https://www.kaggle.com/code/abhijeetkumarpatra/team-infinity-p2p-r2-inference`
+## Running Inference on a Folder of Cases
+- Open `03_Inference_and_submission.ipynb` (or the Kaggle inference notebook `team-infinity-p2p-r2-inference`) and point the input directory/path to the folder of test cases.
+- Ensure trained weights and post-processing configuration (`best_postproc.json`) are accessible in the environment.
+- Run the notebook cells to generate segmentation masks, prediction archives, and `submission.csv`.
